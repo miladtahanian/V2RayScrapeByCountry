@@ -1,4 +1,4 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.147:8080#MTSRV (🇳🇱) Server 1
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@193.29.139.235:443#MTSRV (🇳🇱) Server 2
 vless://5689463c-4137-4bab-9831-cb33b06aba3e@5.83.134.143:884?encryption=mlkem768x25519plus.native.0rtt.KP91TJ39Lnzii0K-pMi-7yfo7K8zWoZIXqUEZy-xuSA&host=tgju.org&headerType=http&flow=xtls-rprx-vision#MTSRV (🇳🇱) Server 3
-vless://62deeb41-1e34-49e7-9b95-a06f31adce47@80.173.69.130:8443?security=reality&encryption=none&pbk=1SCVqx_7s9OAUBQwBXNpLkHsUuCz88hbdYdXdVIp5GE&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=www.google.com&sid=a294e6ef57920b32#MTSRV (🇳🇱) Server 4
+vless://f346f223-ebf6-4da3-955e-425de7e9c372@79.137.199.52:21?host=8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev&path=%2F%40Marisa_kristifp%3Dfirefox&security=tls&sni=8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev&type=ws#MTSRV (🇳🇱) Server 4
