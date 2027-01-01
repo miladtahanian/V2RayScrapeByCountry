@@ -1,2 +1,2 @@
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@192.71.244.49:989#MTSRV (🇸🇮) Server 1
-vless://50414e45-4c5f-5a45-5553-2be88f1accda@92.53.191.105:2083?path=/stream/PANEL_ZEUS/2be88f1accda?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=tls&encryption=none&insecure=0&host=amzihve0uvgs.l9z3peezungs.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=amzihve0uvgs.l9z3peezungs.workers.dev#MTSRV (🇸🇮) Server 2
+vless://50414e45-4c5f-5a45-5553-15bc279a96bc@92.53.191.131:443?path=/stream/PANEL_ZEUS/15bc279a96bc&security=tls&fragment=200-3000,1-2,tlshello&encryption=none&insecure=0&host=egzhcjehuh5s.mohadsegholizade540.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=egzhcjehuh5s.mohadsegholizade540.workers.dev#MTSRV (🇸🇮) Server 2
